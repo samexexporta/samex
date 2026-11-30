@@ -29,7 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $name = str_replace(["\r", "\n"], ' ', $v['name']);
         $replyTo = $v['email'];
         // From no domínio do site: um From @gmail.com enviado por outro servidor costuma cair no spam
-        @mail(SAMEX_EMAIL, '=?UTF-8?B?' . base64_encode("Nova cotação - $name") . '?=', $body,
+        @mail(implode(', ', SAMEX_EMAIL_COTACOES),'=?UTF-8?B?' . base64_encode("Nova cotação - $name") . '?=', $body,
             "From: Site Samex <" . SAMEX_EMAIL_FROM . ">\r\nReply-To: $replyTo\r\nContent-Type: text/plain; charset=UTF-8");
         $status = 'ok';
         $v = array_fill_keys(array_keys($v), '');

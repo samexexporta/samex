@@ -1,6 +1,7 @@
 <?php
 // ===== Dados do site (samexexporta.com.br) =====
-const SAMEX_EMAIL    = 'samex.exportacao@gmail.com'; // aparece no rodapé e recebe as cotações
+const SAMEX_EMAIL    = 'contato@samexexporta.com.br'; // aparece no rodapé e recebe as cotações
+const SAMEX_EMAIL_COTACOES = [SAMEX_EMAIL, 'samex.exportacao@gmail.com']; // todos que recebem as cotações do formulário
 const SAMEX_EMAIL_FROM = 'nao-responda@samexexporta.com.br'; // remetente técnico das cotações (o Reply-To é o e-mail do cliente)
 const SAMEX_WHATSAPP = '';                      // DDI + DDD + número, só dígitos. Vazio = o link do WhatsApp fica escondido
 const SAMEX_LANGS    = ['pt', 'es'];

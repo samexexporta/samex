@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://samexexporta.com.br/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/produtos.php</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/produtos.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/produtos.php?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/produtos.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/produtos.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/produtos.php?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/como-funciona.php</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/como-funciona.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/como-funciona.php?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/como-funciona.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/como-funciona.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/como-funciona.php?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/sobre.php</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/sobre.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/sobre.php?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/sobre.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/sobre.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/sobre.php?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/contato.php</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/contato.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/contato.php?lang=es"/>
+  </url>
+  <url>
+    <loc>https://samexexporta.com.br/contato.php?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://samexexporta.com.br/contato.php"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://samexexporta.com.br/contato.php?lang=es"/>
+  </url>
+</urlset>

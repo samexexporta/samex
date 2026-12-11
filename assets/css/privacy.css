@@ -1,0 +1,43 @@
+/* Página de política de privacidade */
+
+.wrap.privacy {
+  max-width: 760px;
+  padding: 40px 0 70px;
+}
+
+.privacy h1 {
+  color: var(--navy);
+  font-size: 34px;
+  line-height: 1.2;
+  margin: 24px 0 4px;
+}
+
+.privacy h2 {
+  color: var(--navy);
+  font-size: 19px;
+  margin: 30px 0 6px;
+}
+
+.privacy p {
+  margin: 0 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.privacy a {
+  color: var(--blue);
+}
+
+.privacy .updated {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .privacy h1 {
+    font-size: 28px;
+  }
+}

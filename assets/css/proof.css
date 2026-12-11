@@ -1,0 +1,55 @@
+/* Faixa de diferenciais */
+
+.proof {
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+
+.proof .wrap {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+}
+
+.proof-item {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 30px;
+  border-right: 1px solid var(--line);
+  line-height: 1.4;
+}
+
+.proof-item:first-child {
+  padding-left: 0;
+}
+
+.proof-item:last-child {
+  border: 0;
+}
+
+.proof-item strong {
+  font-size: 16px;
+  color: var(--navy);
+}
+
+.proof-item span {
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+@media (max-width: 760px) {
+  .proof .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .proof-item,
+  .proof-item:first-child {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 17px 0;
+  }
+
+  .proof-item:last-child {
+    border-bottom: 0;
+  }
+}

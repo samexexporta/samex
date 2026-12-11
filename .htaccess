@@ -1,0 +1,22 @@
+# Impede o acesso ao histórico e aos arquivos de controle do Git.
+RedirectMatch 404 "/\.git"
+
+# Endereços do site antigo (PHP), que já estão no Google: levam para a seção
+# correspondente da página nova. O ?lang=es continua funcionando.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{QUERY_STRING} ^(.+)$
+  RewriteRule \.php$ - [E=SAMEX_QS:?%1]
+  RewriteCond %{REQUEST_URI} ^(.*/)index\.php$
+  RewriteRule ^ %1%{ENV:SAMEX_QS} [R=301,NE,QSD,L]
+  RewriteCond %{REQUEST_URI} ^(.*/)produtos\.php$
+  RewriteRule ^ %1%{ENV:SAMEX_QS}#produtos [R=301,NE,QSD,L]
+  RewriteCond %{REQUEST_URI} ^(.*/)como-funciona\.php$
+  RewriteRule ^ %1%{ENV:SAMEX_QS}#operacoes [R=301,NE,QSD,L]
+  RewriteCond %{REQUEST_URI} ^(.*/)sobre\.php$
+  RewriteRule ^ %1%{ENV:SAMEX_QS}#sobre [R=301,NE,QSD,L]
+  RewriteCond %{REQUEST_URI} ^(.*/)contato\.php$
+  RewriteRule ^ %1%{ENV:SAMEX_QS}#contato [R=301,NE,QSD,L]
+  RewriteCond %{REQUEST_URI} ^(.*/)creditos\.php$
+  RewriteRule ^ %1%{ENV:SAMEX_QS} [R=301,NE,QSD,L]
+</IfModule>

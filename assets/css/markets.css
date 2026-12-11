@@ -1,0 +1,84 @@
+/* Seção Mercados */
+
+.market {
+  background: var(--navy);
+  color: white;
+}
+
+.market .section-title {
+  color: white;
+}
+
+.market .eyebrow {
+  color: #9acff2;
+}
+
+.market-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+}
+
+.market p:not(.eyebrow) {
+  color: #dceaf6;
+  font-size: 17px;
+}
+
+.route-card {
+  border: 1px solid #50718e;
+  background: #113a60;
+  padding: 25px 30px;
+  border-radius: 6px;
+}
+
+.route-card svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.route-label {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #50718e;
+  padding-top: 13px;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #def0ff;
+}
+
+@media (max-width: 1050px) {
+  .market-grid {
+    gap: 38px;
+  }
+}
+
+@media (max-width: 760px) {
+  .market-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+/* Rotas de expansão no mapa */
+.route-expansion {
+  fill: none;
+  stroke: #9dd9ff;
+  stroke-width: 1.2;
+  stroke-dasharray: 3 4;
+  opacity: .75;
+  animation: route-flow 1.4s linear infinite;
+}
+
+@keyframes route-flow {
+  to {
+    stroke-dashoffset: -7;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-expansion {
+    animation: none;
+  }
+}

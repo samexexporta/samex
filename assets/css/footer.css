@@ -1,0 +1,43 @@
+/* Rodapé */
+
+.footer {
+  border-top: 1px solid var(--line);
+  background: #f5f8fa;
+  padding: 40px 0;
+}
+
+.footer-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer img {
+  width: 165px;
+  mix-blend-mode: multiply;
+}
+
+.footer p {
+  color: var(--muted);
+  font-size: 13px;
+  margin: 8px 0 0;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  color: var(--navy);
+}
+
+@media (max-width: 760px) {
+  .footer-grid {
+    display: block;
+  }
+
+  .footer-nav {
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+}

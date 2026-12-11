@@ -1,0 +1,62 @@
+/* Seção Como atuamos */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 0;
+  border-top: 1px solid var(--line);
+  margin-top: 40px;
+}
+
+.step {
+  padding: 26px 22px 5px 0;
+  border-right: 1px solid var(--line);
+}
+
+.step+.step {
+  padding-left: 24px;
+}
+
+.step:last-child {
+  border-right: 0;
+}
+
+.icon {
+  width: 46px;
+  height: 46px;
+  color: var(--blue);
+  margin-bottom: 17px;
+}
+
+.step h3 {
+  font-size: 19px;
+  line-height: 1.35;
+  color: var(--navy);
+  margin: 0 0 9px;
+}
+
+.step p {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .step,
+  .step+.step {
+    padding: 18px 10px 0 0;
+    border: 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

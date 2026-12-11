@@ -1,0 +1,14 @@
+# Sistema e editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+
+# Segredos, logs e backups
+.env
+*.log
+*.bak
+*.zip
+
+# Plano mestre: somente local, nunca enviar
+docs/SAMEX_2_0_Plano_Mestre_Institucional.md

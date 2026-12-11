@@ -1,0 +1,137 @@
+/* Seção Contato e formulário */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 70px;
+}
+
+.contact-info {
+  display: grid;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.contact-info div {
+  border-left: 2px solid var(--blue);
+  padding-left: 14px;
+}
+
+.contact-info strong {
+  display: block;
+}
+
+.contact-info a {
+  overflow-wrap: anywhere;
+  color: var(--blue);
+}
+
+.form {
+  border: 1px solid var(--line);
+  padding: 30px;
+  background: var(--light);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field.full {
+  grid-column: 1/-1;
+}
+
+.field label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid #becedb;
+  border-radius: 4px;
+  padding: 10px 12px;
+  color: var(--ink);
+  background: white;
+  min-width: 0;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.form .note {
+  margin: 0;
+  grid-column: 1/-1;
+}
+
+.form > .btn {
+  justify-self: start;
+  grid-column: 1/-1;
+}
+
+.btn:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.form .note a {
+  color: var(--blue);
+}
+
+.trap {
+  position: absolute;
+  left: -9999px;
+}
+
+.form-status {
+  grid-column: 1/-1;
+  font-size: 14px;
+  font-weight: 700;
+  color: #174e76;
+}
+
+.form-fallback {
+  grid-column: 1/-1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.form-draft {
+  width: 100%;
+  font-size: 14px;
+  color: var(--muted);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 12px;
+}
+
+@media (max-width: 1050px) {
+  .contact-grid {
+    gap: 38px;
+  }
+}
+
+@media (max-width: 760px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .form {
+    padding: 18px;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
